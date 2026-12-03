@@ -8,27 +8,27 @@ This charter is a proposal for discussion. Please send feedback as GitHub issues
 
 ## Goals
 
-Verifiable credentials are moving into uses where a wrong decision is expensive or hard to undo: qualified attestations of attributes, business registers, product passports, supply chains, and automated decisions by software agents, industrial AI and robots. These uses need fewer options and stronger guarantees than a general data model provides.
+Verifiable credentials are moving into uses where a wrong decision is expensive or hard to undo: (qualified) electronic attestations of attributes ((Q)EAAs), business registers, digital product passports, audit certifications, supply chain data is used in automated processes by software agents, industrial AI, and robots. These application areas need verifiable, trustworthy information and stronger guarantees than a general data model provides.
 
-The group develops a **high-assurance profile of the W3C Verifiable Credentials specifications**: the [Verifiable Credentials Data Model](https://www.w3.org/TR/vc-data-model/) (VCDM 2.1 once it is a Recommendation, staying compatible with 2.0 deployments in the meantime) together with related specifications, such as [Verifiable Credential Data Integrity](https://www.w3.org/TR/vc-data-integrity/) and its cryptosuites, [Securing Verifiable Credentials using JOSE and COSE](https://www.w3.org/TR/vc-jose-cose/), [Bitstring Status List](https://www.w3.org/TR/vc-bitstring-status-list/), [Controlled Identifiers](https://www.w3.org/TR/cid-1.0/) and [Recognized Entities](https://www.w3.org/TR/vc-recognized-entities/). The Profile is a cross-section of this suite: a small, testable set of choices and requirements that issuers, wallets, verifiers and the publishers of credential vocabularies can implement. The aim is a verifiable evidence layer that people and machines can rely on. It is anchored in the eIDAS trust framework and works with comparable frameworks elsewhere.
+The group develops a **high-assurance interoperability profile (HAIP) of the W3C Verifiable Credentials specifications**: the [Verifiable Credentials Data Model](https://www.w3.org/TR/vc-data-model/) (VCDM 2.1 once it is a Recommendation, staying compatible with 2.0 deployments in the meantime) together with related specifications, such as [Verifiable Credential Data Integrity](https://www.w3.org/TR/vc-data-integrity/) and its cryptosuites, [Securing Verifiable Credentials using JOSE and COSE](https://www.w3.org/TR/vc-jose-cose/), [Bitstring Status List](https://www.w3.org/TR/vc-bitstring-status-list/), [Controlled Identifiers](https://www.w3.org/TR/cid-1.0/) and [Recognized Entities](https://www.w3.org/TR/vc-recognized-entities/). The W3C VC HAIP profile is a cross-section of this suite: a small, testable set of choices and requirements that issuers, wallets, verifiers and the publishers of credential vocabularies can implement. The aim is a verifiable evidence layer that people and machines can rely on. It is anchored in the eIDAS trust framework and has the goal to work with comparable frameworks elsewhere.
 
 ### Objectives
 
-1. **Fewer options, same specifications.** Profile the VC specifications rather than extend them. Choose securing mechanisms, algorithms, key resolution, holder binding and status mechanisms that are mandatory to implement.
-2. **Trustworthy meaning.** Make the documents that give a credential its meaning (contexts, vocabularies, schemas) verifiable: identified, integrity-protected, versioned and loaded under clear rules, so that two verifiers reach the same reading of the same credential.
+1. **Fewer options, same specifications.** Profile the VC specifications rather than extend them. Choose securing mechanisms, algorithms, key resolution, trust lists, holder binding (where applicable) and status mechanisms that are mandatory to implement.
+2. **Trustworthy meaning.** Make the documents that give a credential its meaning (contexts, vocabularies, schemas) verifiable: identified, integrity-protected, versioned, and loaded under clear rules, so that two verifiers reach the same reading of the same credential.
 3. **Regulatory alignment.** Work with existing trust frameworks, using the EU as the reference case: qualified and non-qualified attestations of attributes under eIDAS 2.0 (ETSI TS 119 472 series), trusted lists and the European Business Wallet. Keep the core usable in other jurisdictions (see below).
-4. **Interoperable exchange.** Define how profiled credentials travel over existing issuance, presentation and exchange protocols, including machine-to-machine and data space protocols, without defining new protocols. Analyse the protocol architecture options before choosing bindings.
+4. **Interoperable exchange.** (If applicable) Define how profiled credentials travel over existing issuance, presentation and exchange protocols, including machine-to-machine and data space protocols, without defining new protocols. Analyse the protocol architecture options before choosing bindings.
 5. **Evidence for automated decisions.** Define what a relying party, human or machine, records so that a decision based on a credential can be explained and checked later.
 6. **Long-term readiness.** Provide for long-lived credentials, including algorithm agility and a transition path to quantum-resistant signatures.
 7. **Testability.** Every normative requirement is backed by an open test, including negative tests for known attacks, wherever a test is possible.
 
 ## Why the group starts with the European Union as its reference case
 
-The European Union is the first jurisdiction to give verifiable attestations of attributes a detailed legal framework. That framework is backed by technical standards and by wallets for citizens and, as proposed, for businesses:
+The European Union is the first jurisdiction to give qualified electronic attestations of attributes a detailed legal framework. That framework is backed by technical standards and by wallets for citizens and, as proposed, for businesses:
 
-- **eIDAS 2.0.** Regulation (EU) 2024/1183 amends the eIDAS Regulation (EU) No 910/2014. It introduces the European Digital Identity Wallet and makes the electronic attestation of attributes a trust service with defined legal effects. Qualified attestations and attestations from public bodies responsible for authentic sources have the same legal effect as lawfully issued paper attestations and are recognised across Member States (Article 45b).
-- **European Business Wallet.** The European Commission has proposed a business wallet for companies and public bodies. It would let them exchange attestations and documents with legal effect, for example for business registration, company representation, tax, trade and supply chains.
-- **Technical standards.** ETSI TS 119 472-1 already specifies how an attestation of attributes, including a qualified one, is built with the W3C Verifiable Credentials Data Model 2.0, alongside other formats. Parts 2 and 3 of the series cover presentation and issuance.
+- **eIDAS 2.0.** Regulation (EU) 2024/1183 amends the eIDAS Regulation (EU) No 910/2014. It introduces the European Digital Identity Wallet and makes the electronic attestation of attributes a trust service with defined legal effects. Qualified electronic attestation of attributes and attestations from public bodies responsible for authentic sources have the same legal effect as lawfully issued paper attestations and are recognised across Member States (Article 45b).
+- **European Business Wallet.** The European Commission has proposed EU business wallets for companies and public bodies. It would let them exchange QEAAs with legal effect, for example for business registration, company representation, tax, trade and supply chain use cases.
+- **Technical standards.** ETSI TS 119 472-1 already specifies how a QEAAs and EAAs are built with the W3C Verifiable Credentials Data Model 2.0, alongside other formats. Parts 2 and 3 of the series cover presentation and issuance.
 - **Legal compliance.** In these settings an organisation must be able to show that a credential it relied on met the legal requirements, and that its decision followed from it. That needs more than a valid signature.
 
 These requirements are among the most demanding for verifiable credentials today, so the group uses the EU as its **reference case**. Qualified attestations of attributes expressed as W3C Verifiable Credentials ("qualified verifiable credentials") are the benchmark for high assurance in this group.
@@ -52,7 +52,7 @@ We expect comparable trust models to emerge in other jurisdictions soon. The gro
 
   The term is used in the profile's own sense. It is distinct from, though compatible with, the eIDAS assurance levels for electronic identification means (low, substantial, high).
 - **Legal compliance.** Meeting the legal requirements that apply to issuing and relying on a credential: eIDAS and its implementing acts, data protection law, and sector rules such as those for product passports or anti-money-laundering checks. The profile supports compliance by making requirements explicit and testable. It does not by itself establish legal recognition, which remains with the competent authorities (see Out of Scope).
-- **VC-HAP.** The short name of the Profile. "VC" places it in the W3C Verifiable Credentials specification family, whose short names all start with "vc-" (for example vc-data-model-2.0, vc-data-integrity, vc-jose-cose and vc-bitstring-status-list). "HAP" stands for **H**igh **A**ssurance **P**rofile. The short name deliberately differs from OpenID's High Assurance Interoperability Profile (HAIP), which profiles SD-JWT VC and ISO mdoc. The Community Group keeps its own name and short name (vc-haip); VC-HAP names the specification it produces.
+- **VC-HAIP.** The short name of the Profile. "VC" places it in the W3C Verifiable Credentials specification family, whose short names all start with "vc-" (for example vc-data-model-2.0, vc-data-integrity, vc-jose-cose and vc-bitstring-status-list). "HAIP" stands for **H**igh **A**ssurance **Interoperability** **P**rofile. The short name deliberately differs from OpenID's High Assurance Interoperability Profile (HAIP), which profiles SD-JWT VC and ISO mdoc. The Community Group keeps its own name and short name (vc-haip); VC-HAIP names the specification it produces.
 
 ## Scope of Work
 
@@ -60,7 +60,7 @@ We expect comparable trust models to emerge in other jurisdictions soon. The gro
   - securing mechanisms (Data Integrity and VC-JOSE-COSE) and their parameters;
   - algorithms and cryptographic agility;
   - issuer identification, issuer authorisation and key resolution;
-  - holder binding and selective disclosure;
+  - holder binding and selective disclosure (where applicable);
   - credential status;
   - rules for the integrity, versioning and loading of contexts, vocabularies and schemas;
   - checks a verifier performs before JSON-LD processing, building on Credential Validators (https://www.w3.org/TR/vc-recognized-entities-1.0/#credential-validators);
@@ -82,7 +82,7 @@ We expect comparable trust models to emerge in other jurisdictions soon. The gro
 
 ### Specifications
 
-- Short name: **VC-HAP** (see "Terms used in this charter"). The group confirms the name and short name early; the group's own name (as Github name) and short name (vc-haip) stay unchanged.
+- Short name: **VC-HAIP** (see "Terms used in this charter"). The group confirms the name and short name early; the group's own name (as Github name) and short name (vc-haip) stay unchanged.
 - **Experimental securing mechanisms** (optional): separate draft specifications, distinct from the Profile, incubated for later submission to a W3C Working Group. They are not part of the Profile's conformance requirements.
 
 ### Non-Normative Reports
@@ -123,7 +123,7 @@ The W3C Code of Conduct and W3C Antitrust and competition policy apply to partic
 
 ## Work Limited to Charter Scope
 
-The group will not publish Specifications on topics other than those listed under Specifications above. See below for how to modify the charter.
+The group will not publish specifications on topics other than those listed under specifications above. See below for how to modify the charter.
 
 ## Contribution Mechanics
 
