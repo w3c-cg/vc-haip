@@ -1,6 +1,6 @@
-# High Assurance Profile for W3C VCDM 2.0 Community Group
+# High Assurance Interoperability Profile for W3C VCDM 2.0 Community Group
 
-This repository is being used for work in the W3C High Assurance Profile for W3C VCDM 2.0 Community Group, governed by the [W3C Community License
+This repository is being used for work in the W3C High Assurance Interoperability Profile for W3C VCDM 2.0 Community Group, governed by the [W3C Community License
 Agreement (CLA)](http://www.w3.org/community/about/process/cla/). To make substantive contributions,
 you must join the CG.
 
