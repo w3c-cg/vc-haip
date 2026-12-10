@@ -8,26 +8,9 @@ This charter is a proposal for discussion. Please send feedback as GitHub issues
 
 ## Goals
 
-The mission of this Community Group is to define a technical profile for the issuance, management, presentation, and verification of W3C Verifiable Credentials as Qualified Electronic Attestations of Attributes (QEAAs) in accordance with eIDAS 2.0, its implementing acts, and the requirements for Level of Assurance High, including their use as EU Company Certificates (EUCCs) pursuant to Directive (EU) 2025/25. 
+The mission of this Community Group is to define a technical profile for the issuance, presentation, and verification of W3C Verifiable Credentials as Qualified Electronic Attestations of Attributes (QEAAs), in accordance with eIDAS 2.0 and the applicable High Assurance Profile requirements, including their use as EU Company Certificates pursuant to Directive (EU) 2025/25. The group is open to incorporate relevant regulatory requirements from other jurisdictions to foster global use of the profile.
 
-The group will specify interoperable mechanisms for establishing and verifying trust, including 
-- qualified electronic signatures and seals,
-- cryptographic agility;
-- X.509 certificate chain validation, 
-- verification of Qualified Trust Service Providers (QTSPs) and their qualified services against EU Trusted Lists, 
-- credential and certificate validity and revocation, 
-- verification of attributes against authentic sources, 
-- certified wallet environments, 
-- secure cryptographic key management, 
-- wallet and key attestation, 
-- holder binding, 
-- proof of possession, 
-- selective disclosure, and 
-- privacy-preserving presentation. 
-
-The profile will also address the representation of legally mandated company attributes, European Unique Identifiers (EUIDs), company registration and legal status, representation rights, and the authenticity of information originating from official business registers. 
-
-The group aims to establish a W3C-based high-assurance interoperability profile aligned with the European Digital Identity Wallet Architecture and Reference Framework (ARF), relevant ETSI standards, and applicable European regulatory requirements, while identifying and addressing any standardisation and regulatory gaps necessary to enable its adoption. 
+The group will select interoperable mechanisms for establishing and verifying trust, including the validation of electronic signatures and seals, the verification of Qualified Trust Service Providers (QTSPs) against EU Trusted Lists, secure wallet requirements, credential status and revocation mechanisms, and other applicable regulatory, technical, and security requirements. The objective is to enable interoperable, trustworthy, and legally compliant use of W3C Verifiable Credentials within the digital identity ecosystem. 
 
 The group develops a **high-assurance profile of the W3C Verifiable Credentials specifications**: the [Verifiable Credentials Data Model](https://www.w3.org/TR/vc-data-model/) (VCDM 2.1 once it is a Recommendation, staying compatible with 2.0 deployments in the meantime) together with related specifications, such as [Verifiable Credential Data Integrity](https://www.w3.org/TR/vc-data-integrity/) and its cryptosuites, [Securing Verifiable Credentials using JOSE and COSE](https://www.w3.org/TR/vc-jose-cose/), [Bitstring Status List](https://www.w3.org/TR/vc-bitstring-status-list/), [Controlled Identifiers](https://www.w3.org/TR/cid-1.0/) and [Recognized Entities](https://www.w3.org/TR/vc-recognized-entities/). The Profile is a cross-section of this suite: a small, testable set of choices and requirements that issuers, wallets, verifiers and the publishers of credential vocabularies can implement. The aim is a verifiable evidence layer that people and machines can rely on. It is anchored in the eIDAS trust framework and works with comparable frameworks elsewhere.
 
