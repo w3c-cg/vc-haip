@@ -8,7 +8,7 @@ This charter is a proposal for discussion. Please send feedback as GitHub issues
 
 ## Goals
 
-The mission of this Community Group is to define a technical profile for the issuance, presentation, and verification of W3C Verifiable Credentials as Qualified Electronic Attestations of Attributes (QEAAs), in accordance with eIDAS 2.0 and the applicable High Assurance Profile requirements, including their use as EU Company Certificates pursuant to Directive (EU) 2025/25. The group is open to incorporate relevant regulatory requirements from other jurisdictions to foster global use of the profile.
+The mission of this Community Group is to define a technical profile for the issuance, presentation, and verification of W3C Verifiable Credentials as Qualified Electronic Attestations of Attributes (QEAAs) and Public-body attestations (PuB-EAAs), in accordance with eIDAS 2.0 and the applicable High Assurance Profile requirements, including their use as EU Company Certificates pursuant to Directive (EU) 2025/25. The group is open to incorporate relevant regulatory requirements from other jurisdictions to foster global use of the profile.
 
 The group will select interoperable mechanisms for establishing and verifying trust, including the validation of electronic signatures and seals, the verification of Qualified Trust Service Providers (QTSPs) against EU Trusted Lists, secure wallet requirements, credential status and revocation mechanisms, and other applicable regulatory, technical, and security requirements. The objective is to enable interoperable, trustworthy, and legally compliant use of W3C Verifiable Credentials within the digital identity ecosystem. 
 
