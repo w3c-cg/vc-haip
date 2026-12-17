@@ -1,0 +1,1568 @@
+11:09:24 --> 11:09:26
+Susanne Guth-Orlowski: All right.
+
+11:09:26 --> 11:09:29
+Susanne Guth-Orlowski: Now, who counted the participants?
+
+11:09:29 --> 11:09:36
+Susanne Guth-Orlowski: Who knows when everyone's back? I'll leave the other meeting open.
+
+11:09:36 --> 11:09:39
+Susanne Guth-Orlowski: That seems to work in parallel.
+
+11:09:43 --> 11:09:45
+Susanne Guth-Orlowski: Okay.
+
+11:09:49 --> 11:09:51
+Susanne Guth-Orlowski: Good.
+
+11:09:51 --> 11:09:53
+Susanne Guth-Orlowski: Um…
+
+11:09:54 --> 11:09:56
+Susanne Guth-Orlowski: Then, um…
+
+11:09:57 --> 11:10:03
+Susanne Guth-Orlowski: Agenda review for today. Um, I would like to, uh…
+
+11:10:03 --> 11:10:05
+Susanne Guth-Orlowski: share with you…
+
+11:10:05 --> 11:10:09
+Susanne Guth-Orlowski: Oh, yeah, there is another guest.
+
+11:10:09 --> 11:10:15
+Susanne Guth-Orlowski: Hang on, I'm in the other meeting as well. I will…
+
+11:10:15 --> 11:10:18
+Susanne Guth-Orlowski: Tell him that we're in this other meeting now.
+
+11:10:35 --> 11:10:38
+Susanne Guth-Orlowski: Sorry, I have to…
+
+11:10:38 --> 11:10:42
+Susanne Guth-Orlowski: Get the other 2 people in this meeting. One moment, please.
+
+11:11:15 --> 11:11:19
+Susanne Guth-Orlowski: Alright, so we will have two more people here.
+
+11:11:19 --> 11:11:22
+Susanne Guth-Orlowski: And in a second.
+
+11:11:23 --> 11:11:26
+Susanne Guth-Orlowski: All right, agenda review.
+
+11:11:26 --> 11:11:28
+Susanne Guth-Orlowski: Um…
+
+11:11:30 --> 11:11:45
+Susanne Guth-Orlowski: I would like to, uh, look at the… the… or, you know, show you the things that I did prepare after our last meeting. Um, I updated the, um…
+
+11:11:45 --> 11:12:03
+Susanne Guth-Orlowski: the charter. I made a skeleton, more or less, for the draft specification. We can discuss about contributions that have come along, and any other discussion, and then, you know, next steps.
+
+11:12:03 --> 11:12:14
+Susanne Guth-Orlowski: Um, and maybe if we want to change the agenda of next meeting. Uh, during the discussion of the specification, I would also like to…
+
+11:12:14 --> 11:12:16
+Susanne Guth-Orlowski: Hmm.
+
+11:12:16 --> 11:12:31
+Susanne Guth-Orlowski: I would also like to share the way that I believe brings us to our goal in the most efficient way. And we can do that while we're speaking about the specification.
+
+11:12:16 --> 11:12:17
+Ingo Wolf (Spherity GmbH, DE): Sorry.
+
+11:12:33 --> 11:12:38
+Susanne Guth-Orlowski: Um, do we have any other agenda items that anyone wants to add to the agenda?
+
+11:12:40 --> 11:12:45
+Susanne Guth-Orlowski: If you have something, please raise your hand.
+
+11:12:46 --> 11:12:50
+Susanne Guth-Orlowski: There's some more people coming, sorry, in the other meeting.
+
+11:13:05 --> 11:13:09
+Susanne Guth-Orlowski: Hey, Marta, we are in a different meeting now.
+
+11:13:09 --> 11:13:11
+Susanne Guth-Orlowski: Um, he's…
+
+11:13:11 --> 11:13:17
+Susanne Guth-Orlowski: Yeah, there's the Zoom link in the chat, see you there.
+
+11:13:20 --> 11:13:32
+Susanne Guth-Orlowski: Okay, sorry for the confusion of this, uh, at the beginning of this meeting. It will be better next time. Um, alright, so I will be sharing the GitHub.
+
+11:14:09 --> 11:14:17
+Nick Smith: Hey, Susanne, while we're getting ready to start, is the charter in GitHub as well?
+
+11:14:12 --> 11:14:14
+Susanne Guth-Orlowski: Mm-hmm.
+
+11:14:17 --> 11:14:20
+Nick Smith: I'm just looking at the minutes from last week.
+
+11:14:19 --> 11:14:26
+Susanne Guth-Orlowski: It is, it is. And I wanted to get to that first. Just give me one second.
+
+11:14:23 --> 11:14:25
+Nick Smith: Awesome. Thank you.
+
+11:14:25 --> 11:14:27
+Nick Smith: No, no rush, no rush.
+
+11:14:27 --> 11:14:30
+Susanne Guth-Orlowski: Yeah…
+
+11:14:31 --> 11:14:36
+Susanne Guth-Orlowski: Alright, it doesn't show me the window here in Zoom for some reason.
+
+11:14:36 --> 11:14:39
+Susanne Guth-Orlowski: Um…
+
+11:14:39 --> 11:14:40
+Susanne Guth-Orlowski: Ah, here we are.
+
+11:14:42 --> 11:14:44
+Susanne Guth-Orlowski: All right.
+
+11:14:43 --> 11:14:45
+Nick Smith: Oh, yeah. Sorry.
+
+11:14:44 --> 11:14:52
+Susanne Guth-Orlowski: So that's our GitHub, how it looks now. I'll give you a brief update of what happened.
+
+11:14:52 --> 11:15:06
+Susanne Guth-Orlowski: as discussed last week, I did add to the charter the the a bit more high level goals. I added them here at the beginning. That's the text we discussed.
+
+11:15:06 --> 11:15:21
+Susanne Guth-Orlowski: I also added the public body attestations, what Detlef was suggesting, I believe. And then the general consensus was that we can leave the charter as is for now and then move on.
+
+11:15:21 --> 11:15:36
+Susanne Guth-Orlowski: Then I also did create a minutes folder where you find the minutes of last week. Those are here. I hope you can see them well. And you find.
+
+11:15:36 --> 11:15:39
+Susanne Guth-Orlowski: The format useful.
+
+11:15:39 --> 11:15:54
+Susanne Guth-Orlowski: Constructive comments are always welcome. There's also an index document that points to the upcoming meetings. So that's the central page for meetings.
+
+11:15:54 --> 11:16:06
+Susanne Guth-Orlowski: Uh, and information. And then, very importantly, I, uh, came up with a draft specification, which is here in the specification folder.
+
+11:16:06 --> 11:16:18
+Susanne Guth-Orlowski: Um, and, um, this is something I'd like to discuss, but first of all, is anyone, does anyone have any comments on charter or minutes, please?
+
+11:16:21 --> 11:16:27
+Susanne Guth-Orlowski: Yeah, I see someone raised his hand and that's Ivan. Please go ahead.
+
+11:16:29 --> 11:16:35
+Ivan Herman: So I have administrator right to this or, or.
+
+11:16:35 --> 11:16:40
+Ivan Herman: Management, right, I don't remember, one of the two. For this repo.
+
+11:16:40 --> 11:16:44
+Ivan Herman: Uh, so if you want to have rights to…
+
+11:16:44 --> 11:16:47
+Ivan Herman: To write to the repo, you have to go through me.
+
+11:16:47 --> 11:16:53
+Ivan Herman: give me your Github account, and I mean the Github handle.
+
+11:16:53 --> 11:17:00
+Ivan Herman: And then I can add anyone there. I have already added Ingo, because he said he would be co-editor.
+
+11:17:00 --> 11:17:02
+Ivan Herman: And I received.
+
+11:17:02 --> 11:17:07
+Ivan Herman: I received well, I received or found.
+
+11:17:07 --> 11:17:11
+Ivan Herman: The GitHub handle for Marta and Sven.
+
+11:17:11 --> 11:17:15
+Ivan Herman: And I'm still waiting for Federico to send me…
+
+11:17:15 --> 11:17:20
+Ivan Herman: These people have already a right access to the repository.
+
+11:17:20 --> 11:17:23
+Ivan Herman: But, and of course, Susanne has.
+
+11:17:24 --> 11:17:29
+Ivan Herman: So, but that's, you know, the GitHub has to be administered sometimes, so.
+
+11:17:31 --> 11:17:46
+Susanne Guth-Orlowski: Thank you very much, Ivan, for helping us there in the silence without someone actually asking you to do that. That's very nice of you. And everyone else who wants to make comments.
+
+11:17:46 --> 11:17:52
+Susanne Guth-Orlowski: Uh, I suggest that you do them as, um…
+
+11:17:52 --> 11:18:01
+Susanne Guth-Orlowski: Uh, yeah, as issues, to really raise issues, so that we can… we can… we have them all at the same place, and we can discuss them and comment them.
+
+11:18:01 --> 11:18:16
+Susanne Guth-Orlowski: I did saw an email coming through also during last week with a comment, um, and that's more difficult to handle than if it's coming through by email, so I'm… I, uh, want to, um…
+
+11:18:16 --> 11:18:22
+Susanne Guth-Orlowski: suggest to anyone that this is any comment will be created as issue.
+
+11:18:22 --> 11:18:37
+Susanne Guth-Orlowski: Um, is someone having a issue writing, you know, issues to the GitHub? Is everyone familiar with it, or does anyone need help to work on the GitHub? Because when I started with this, you know, it wasn't…
+
+11:18:37 --> 11:18:43
+Susanne Guth-Orlowski: It's really self-explanatory how to make comments.
+
+11:18:44 --> 11:18:49
+Susanne Guth-Orlowski: If you have any issues, just please, you know…
+
+11:18:49 --> 11:18:59
+Susanne Guth-Orlowski: write us, and then we can… we can definitely help you. And we need all your contributions and comments, so this shouldn't be a burden or a hurdle for you to contribute.
+
+11:19:00 --> 11:19:07
+Susanne Guth-Orlowski: Okay, thank you. Do we have other comments on the charter or minutes or anything else?
+
+11:19:08 --> 11:19:14
+Susanne Guth-Orlowski: Uh, because we're setting up everything right now, I just want to make sure that this is understandable for you guys.
+
+11:19:15 --> 11:19:20
+Susanne Guth-Orlowski: Uh, okay. Doesn't seem to be the case. Then, um…
+
+11:19:19 --> 11:19:27
+Nick Smith: Yes, Susanne. Susanne, I'm I'm reading the chart. I'm reading the charter, and I think it looks really clear. So you know, even for someone that's.
+
+11:19:20 --> 11:19:22
+Susanne Guth-Orlowski: Yeah?
+
+11:19:27 --> 11:19:33
+Nick Smith: half technical, probably more on the business application side. I think it's well written. So thank you.
+
+11:19:33 --> 11:19:37
+Susanne Guth-Orlowski: You've been reading the charter, you mean?
+
+11:19:37 --> 11:19:50
+Susanne Guth-Orlowski: The charter? Ah, okay. Yeah, I mean, it could be, you know, it's not perfect, it could be better, but we understood last week that we don't have to, you know, make it perfect to move on, and actually we want to move on.
+
+11:19:38 --> 11:19:39
+Nick Smith: Yes.
+
+11:19:50 --> 11:19:55
+Susanne Guth-Orlowski: Alright, so, um, you're still seeing my screen.
+
+11:19:55 --> 11:20:06
+Susanne Guth-Orlowski: Um, so I've created this draft specification, um, on our work. I've added the editors that have.
+
+11:20:06 --> 11:20:09
+Susanne Guth-Orlowski: Uh, that volunteered last week.
+
+11:20:09 --> 11:20:17
+Susanne Guth-Orlowski: I also did put a little abstract in here. This can be changed at any time.
+
+11:20:17 --> 11:20:33
+Susanne Guth-Orlowski: And the status of the document, because others do this as well. Parts of it were actually also generated by AI, so I'm not sure about that, especially not OpenID for VC.
+
+11:20:33 --> 11:20:47
+Susanne Guth-Orlowski: Um, so please, you know, um, if anything at the beginning sounds stupid to you, then, um, feel free to, to change it by, uh, by raising a change request.
+
+11:20:47 --> 11:20:58
+Susanne Guth-Orlowski: Um, some terminology and some framework in, uh, introduction. So, I mean, this, you know, is AI-generated. I didn't do anything about it.
+
+11:20:58 --> 11:21:13
+Susanne Guth-Orlowski: Um, but what I like is, uh, this traceability or, yeah, the general matrix of the regulatory topics that we have to, um.
+
+11:21:13 --> 11:21:29
+Susanne Guth-Orlowski: fulfill, um, and the direct, um, link to the eIDAS framework, um, the sections. That's something I think is very helpful and meaningful, because it keeps us in our.
+
+11:21:29 --> 11:21:39
+Susanne Guth-Orlowski: keeps our focus. So if you find more requirements, regulatory requirements.
+
+11:21:39 --> 11:21:50
+Susanne Guth-Orlowski: to become a high-assurance profile for EIDAS tool, then please, you know, add them here, change it here, or let's discuss it.
+
+11:21:50 --> 11:21:53
+Susanne Guth-Orlowski: Because this, I think, should be complete.
+
+11:21:53 --> 11:22:08
+Susanne Guth-Orlowski: Um, and then I added the two use cases that we had last time, the higher education credentials for labor market, and company authentication for the DPP registry, more or less, or how it's now called.
+
+11:22:08 --> 11:22:16
+Susanne Guth-Orlowski: European Product Registry under the new European Product Act, which was published last week, so…
+
+11:22:16 --> 11:22:19
+Susanne Guth-Orlowski: Um, and…
+
+11:22:19 --> 11:22:41
+Susanne Guth-Orlowski: then, here, I think it's very useful to have use case requirements. I think this is where we want to get to. We want to list all the requirements to be to have a high assurance profile. Public issue authority, qualified attestation, holder binding, you know, levy pass delegation.
+
+11:22:41 --> 11:22:57
+Susanne Guth-Orlowski: revocation lists and so forth. And this is also generated. But it shows how I think we get to our goal in the fastest way. So we take a use case.
+
+11:22:57 --> 11:23:08
+Susanne Guth-Orlowski: Describe it well, describe it also with a flow diagram if I was to decide it alone, but it's up to discussion.
+
+11:23:08 --> 11:23:27
+Susanne Guth-Orlowski: Then, you know, identify in the flow where do we need to, you know, take measures to become a high assurance profile. And then write all those technologies down that we need during this flow.
+
+11:23:27 --> 11:23:41
+Susanne Guth-Orlowski: And, you know, point to technologies that we have at W3C, and if we don't have them at W3C, then, you know, we can discuss how we want to fill the gaps.
+
+11:23:41 --> 11:23:56
+Susanne Guth-Orlowski: Just one more thing. You can already see that maybe the higher education credentials and company authentication for the DPP registry might have different requirements. Yeah. So you see that at least.
+
+11:23:56 --> 11:24:01
+Susanne Guth-Orlowski: you know, AI thought, you know, this use case has…
+
+11:24:01 --> 11:24:07
+Susanne Guth-Orlowski: Those requirements, and… but this use case maybe has different ones.
+
+11:24:07 --> 11:24:17
+Susanne Guth-Orlowski: And from my experience, if you have use cases with different requirements, then obviously you also have different requirements for the profile and different things to fulfill.
+
+11:24:17 --> 11:24:26
+Susanne Guth-Orlowski: So, what I'm trying to suggest is that we find out groups of scenarios, groups of use cases.
+
+11:24:26 --> 11:24:43
+Susanne Guth-Orlowski: Uh, where we find the flow, uh, and then write down the requirements, and for those requirements, we find solutions. But then there might be other, you know, use case groups that need a little bit different requirements, uh, and we write down the flow there and point to the right technologies there.
+
+11:24:44 --> 11:25:01
+Susanne Guth-Orlowski: And then I believe we do not have to make any compromises. Everyone gets what they need for their use cases and hopefully we can live together happily ever after. And that was my little monologue.
+
+11:25:01 --> 11:25:13
+Susanne Guth-Orlowski: to… as an opener for discussion of if you think that's the right way to go, or if you want to do something else. And Ivan is the first in the row, with your hand up, please.
+
+11:25:13 --> 11:25:15
+Ivan Herman: Yeah, um…
+
+11:25:15 --> 11:25:19
+Ivan Herman: Can you move up to the table that you put at the beginning?
+
+11:25:20 --> 11:25:21
+Susanne Guth-Orlowski: This one?
+
+11:25:22 --> 11:25:24
+Ivan Herman: Yes.
+
+11:25:25 --> 11:25:31
+Ivan Herman: So 2 things for someone who is not familiar with any of these official documents.
+
+11:25:31 --> 11:25:33
+Ivan Herman: That may be my role.
+
+11:25:35 --> 11:25:42
+Ivan Herman: I don't fully understand what the regulatory topics themselves mean.
+
+11:25:42 --> 11:25:44
+Susanne Guth-Orlowski: Yep.
+
+11:25:43 --> 11:25:47
+Ivan Herman: how they translate into technical requirements. So I think that if we.
+
+11:25:45 --> 11:25:47
+Susanne Guth-Orlowski: Mm-hmm.
+
+11:25:47 --> 11:25:57
+Ivan Herman: We have them, and I believe you guys that this is. These are the things that are listed in various regulations. We need some sort of an explanation for each of them.
+
+11:25:58 --> 11:26:02
+Ivan Herman: Uh, what it means, because…
+
+11:26:00 --> 11:26:02
+Susanne Guth-Orlowski: You know?
+
+11:26:02 --> 11:26:04
+Ivan Herman: Because I don't understand that.
+
+11:26:05 --> 11:26:08
+Ivan Herman: And also, I am not sure I understand what the…
+
+11:26:08 --> 11:26:17
+Ivan Herman: The right-hand column means section 8, 10, 6, 11, where? This section in this document?
+
+11:26:17 --> 11:26:19
+Ivan Herman: Or section somewhere else.
+
+11:26:21 --> 11:26:26
+Susanne Guth-Orlowski: Yeah, I think it's this work, yeah.
+
+11:26:28 --> 11:26:31
+Ivan Herman: Oh, so these are the sections, these are…
+
+11:26:31 --> 11:26:35
+Ivan Herman: in this section in this document somewhere, or will be.
+
+11:26:35 --> 11:26:45
+Susanne Guth-Orlowski: Yeah, exactly. So the idea would be that you have a matrix where you say, so generally those are regulatory requirements. Yeah.
+
+11:26:43 --> 11:26:44
+Ivan Herman: No.
+
+11:26:44 --> 11:26:50
+Ivan Herman: I understand, Susanne. I'm absolutely fine with it, it just was not clear.
+
+11:26:45 --> 11:26:47
+Susanne Guth-Orlowski: Okay.
+
+11:26:49 --> 11:27:00
+Susanne Guth-Orlowski: Yeah, yeah, okay, no worries. I noted down that we need an explanation for each of those once they're complete. Maybe first we complete them.
+
+11:26:59 --> 11:27:00
+Ivan Herman: And…
+
+11:27:00 --> 11:27:03
+Susanne Guth-Orlowski: Yeah. Did you wanna say something?
+
+11:27:01 --> 11:27:04
+Ivan Herman: And then absolutely non-technical comments.
+
+11:27:04 --> 11:27:10
+Ivan Herman: Am I the only one who hears a very strange low frequency noise in the background?
+
+11:27:10 --> 11:27:15
+Ivan Herman: as if the keyboard of someone was rendered in very, very low frequency.
+
+11:27:13 --> 11:27:17
+Susanne Guth-Orlowski: Yeah, hang on, hang on, hang on, hang on, give me a second.
+
+11:27:22 --> 11:27:26
+Ivan Herman: Now it's not there, so Susanne is the culprit.
+
+11:27:28 --> 11:27:30
+Olivier Gostan | PRISMALIS: Thank you for that.
+
+11:27:33 --> 11:27:35
+Ivan Herman: It was a bit tiring.
+
+11:27:41 --> 11:27:43
+Susanne Guth-Orlowski: Then what about now?
+
+11:27:43 --> 11:27:45
+Ivan Herman: Uh…
+
+11:27:45 --> 11:27:47
+Ingo Wolf (Spherity GmbH, DE): Much better.
+
+11:27:47 --> 11:27:48
+Ivan Herman: Much better.
+
+11:27:47 --> 11:27:48
+Susanne Guth-Orlowski: Okay.
+
+11:27:48 --> 11:27:51
+Ivan Herman: Well, it's still something, but…
+
+11:27:49 --> 11:27:51
+Susanne Guth-Orlowski: Sorry for that, I didn't…
+
+11:27:51 --> 11:27:54
+Susanne Guth-Orlowski: I wasn't, I wasn't aware of the sketch part.
+
+11:27:52 --> 11:27:55
+Ivan Herman: No, it goes on.
+
+11:27:54 --> 11:27:57
+Susanne Guth-Orlowski: It goes on that it's not me.
+
+11:27:59 --> 11:28:03
+Ivan Herman: When you don't move, then we don't hear it.
+
+11:28:05 --> 11:28:08
+Susanne Guth-Orlowski: If I'm on mute, do you hear it?
+
+11:28:08 --> 11:28:10
+Ivan Herman: No, no, no, it's okay.
+
+11:28:09 --> 11:28:16
+Susanne Guth-Orlowski: Hang on, let me also maybe jump out of the call for the other call, maybe that causes some interference.
+
+11:28:18 --> 11:28:26
+Tim Schojohann (Cryptar / Plattform Industry 4.0 - Germany): It sounds a little bit like the microphone is rattling against something, if the microphone has movement or something like that.
+
+11:28:27 --> 11:28:29
+Ivan Herman: Oh, that can be, yes.
+
+11:28:31 --> 11:28:35
+Ingo Wolf (Spherity GmbH, DE): Or it's standing on the table without any…
+
+11:28:32 --> 11:28:34
+Susanne Guth-Orlowski: Now…
+
+11:28:35 --> 11:28:41
+Ingo Wolf (Spherity GmbH, DE): Soft map behind, a bit below, or so. So maybe it's just taking the…
+
+11:28:36 --> 11:28:38
+Susanne Guth-Orlowski: I switched to different…
+
+11:28:41 --> 11:28:43
+Ingo Wolf (Spherity GmbH, DE): vibrations from your keyboard.
+
+11:28:41 --> 11:28:45
+Susanne Guth-Orlowski: I switched to a different microphone now. What do you think of that?
+
+11:28:46 --> 11:28:50
+Susanne Guth-Orlowski: Yeah, okay, but please let me know if it comes back.
+
+11:28:47 --> 11:28:49
+Ivan Herman: It's perfect.
+
+11:28:51 --> 11:29:05
+Susanne Guth-Orlowski: Um, no, okay, I also, for me, it's totally disturbing if I hear such a noise. My brain doesn't work, you know, it goes on hold. Okay, amazing. Glad we could resolve this. Detlef, you're next.
+
+11:28:53 --> 11:28:57
+Ivan Herman: Now it's fine. Don't change anything.
+
+11:29:11 --> 11:29:13
+Detlef Hühnlein: Yes, um…
+
+11:29:13 --> 11:29:17
+Detlef Hühnlein: if I understood the… the overall mission here, um…
+
+11:29:17 --> 11:29:22
+Detlef Hühnlein: Correctly, then we probably don't need to deal with, um…
+
+11:29:22 --> 11:29:29
+Detlef Hühnlein: Yeah, too many details of the European regulations and the regulatory landscape there.
+
+11:29:29 --> 11:29:33
+Detlef Hühnlein: Because I think what… what our mission is to…
+
+11:29:33 --> 11:29:37
+Detlef Hühnlein: To come up with the profile?
+
+11:29:37 --> 11:29:44
+Detlef Hühnlein: Not in a legal and regulatory sense, but in a kind of…
+
+11:29:44 --> 11:29:53
+Detlef Hühnlein: technical sense to reach a high level of security. And this high level of security, um.
+
+11:29:53 --> 11:29:56
+Detlef Hühnlein: for issuing and…
+
+11:29:57 --> 11:30:01
+Detlef Hühnlein: consuming attestations, credentials.
+
+11:30:01 --> 11:30:04
+Detlef Hühnlein: And this… So we…
+
+11:30:05 --> 11:30:17
+Detlef Hühnlein: I think what we should think about is what kind of requirements are necessary to reach a high level of security.
+
+11:30:17 --> 11:30:25
+Detlef Hühnlein: not, um, literally high level of assurance. This is in… in the European regulation, it's…
+
+11:30:25 --> 11:30:34
+Detlef Hühnlein: slightly different. The high level of security is normalized by an ISO standard with, um…
+
+11:30:34 --> 11:30:37
+Detlef Hühnlein: Which comes from the, uh…
+
+11:30:37 --> 11:30:45
+Detlef Hühnlein: Common Criteria domain, and it's also referenced in one document.
+
+11:30:46 --> 11:30:48
+Detlef Hühnlein: One, um…
+
+11:30:49 --> 11:30:58
+Detlef Hühnlein: important characteristics of a credential which is issued by somebody. So it's part also mentioned in.
+
+11:30:58 --> 11:31:00
+Detlef Hühnlein: In OID for VCI.
+
+11:31:00 --> 11:31:10
+Detlef Hühnlein: The issuer states what kind of level of security it wants to achieve, and I think our mission is here to.
+
+11:31:11 --> 11:31:16
+Detlef Hühnlein: to look at, um, W3 VCDM 2.0, and…
+
+11:31:16 --> 11:31:24
+Detlef Hühnlein: create a kind of profile which allows an issuer to reach this level of security higher.
+
+11:31:24 --> 11:31:29
+Detlef Hühnlein: Is this roughly correct? Is this what…
+
+11:31:30 --> 11:31:34
+Detlef Hühnlein: I see thumbs, at least from…
+
+11:31:34 --> 11:31:36
+Susanne Guth-Orlowski: Yeah, and I leave…
+
+11:31:34 --> 11:31:35
+Detlef Hühnlein: Yvonne?
+
+11:31:35 --> 11:31:51
+Detlef Hühnlein: Maybe if we can briefly focus on this question, then everything else could be much easier. So we don't need to dig into the regulatory landscape of Europe or Asia or…
+
+11:31:51 --> 11:31:54
+Detlef Hühnlein: South America, yeah, this is probably…
+
+11:31:55 --> 11:31:59
+Detlef Hühnlein: It's important, but it's probably a little bit beyond our.
+
+11:31:59 --> 11:32:16
+Susanne Guth-Orlowski: Okay, let's see if we have other opinions on the call. And please, I cannot read the chat, so I cannot moderate what's in the chat. So please raise your hand and make your comments there. Nick, you're next.
+
+11:31:59 --> 11:32:02
+Detlef Hühnlein: What should be our scope here?
+
+11:32:16 --> 11:32:19
+Susanne Guth-Orlowski: Did you want to comment on that point also?
+
+11:32:22 --> 11:32:24
+Nick Smith: Yeah, I have, um…
+
+11:32:24 --> 11:32:37
+Nick Smith: Well, first of all, I thought I liked your approach, Susanne, that you outlined in the sort of the I think it was the specification of working from. Yeah, the draft specification of working from.
+
+11:32:29 --> 11:32:31
+Susanne Guth-Orlowski: It's a draft.
+
+11:32:31 --> 11:32:32
+Susanne Guth-Orlowski: Okay.
+
+11:32:37 --> 11:32:41
+Nick Smith: Use cases, and then, uh, precipitating out.
+
+11:32:41 --> 11:32:58
+Nick Smith: the requirements from that. And that made me think we could end up with a lot of different use cases. And so to help align with a small set of use cases and also to help the specification show what is high assurance and what isn't.
+
+11:32:58 --> 11:33:08
+Nick Smith: We might need to just quickly align on, roughly, before we go into all of the different use cases, what we mean by high assurance.
+
+11:33:08 --> 11:33:18
+Nick Smith: And that… you did a little bit of that last week, Susanne, with the focus on some of the European applications and use cases. Um, but I think, you know.
+
+11:33:11 --> 11:33:12
+Susanne Guth-Orlowski: Mm-hmm.
+
+11:33:18 --> 11:33:31
+Nick Smith: high assurance is quite a broad term, so we might just want to kind of get a little bit of alignment there. And it kind of builds on what was just said, you know, about the ISO standard on security. Maybe there's some overlap.
+
+11:33:31 --> 11:33:32
+Nick Smith: So.
+
+11:33:32 --> 11:33:36
+Nick Smith: Just so we don't end up with, like, you know, 200 use cases.
+
+11:33:33 --> 11:33:48
+Susanne Guth-Orlowski: Yeah, no, that's correct. And I also discussed this a little bit offline with Ingo yesterday. I didn't want to have a thousand use cases. I want to have groups of use cases and maybe one use case representing those. Yeah.
+
+11:33:48 --> 11:34:01
+Susanne Guth-Orlowski: because, of course, we cannot do everything, but if you want to authenticate against, you know, a system, then that's one use case. If you want to issue.
+
+11:33:53 --> 11:33:55
+Nick Smith: Yep.
+
+11:34:01 --> 11:34:08
+Susanne Guth-Orlowski: a certificate from the university, that's a different use case. Yeah.
+
+11:34:08 --> 11:34:10
+Susanne Guth-Orlowski: Um…
+
+11:34:10 --> 11:34:18
+Susanne Guth-Orlowski: So, do we have other opinions on this? I'm looking a little bit at Ingo there as well.
+
+11:34:18 --> 11:34:30
+Susanne Guth-Orlowski: what is your view on the general requirements? Because that's… it is… it's very important, this discussion, yeah, it influences our entire work.
+
+11:34:30 --> 11:34:33
+Susanne Guth-Orlowski: Uh, depending on how we decide here.
+
+11:34:38 --> 11:34:40
+Ingo Wolf (Spherity GmbH, DE): Yeah, I can…
+
+11:34:40 --> 11:34:46
+Ingo Wolf (Spherity GmbH, DE): say that I like the approach to talk about, um, security.
+
+11:34:46 --> 11:34:52
+Ingo Wolf (Spherity GmbH, DE): Assurance or security levels instead of insurance levels.
+
+11:34:53 --> 11:34:54
+Ingo Wolf (Spherity GmbH, DE): Um…
+
+11:34:54 --> 11:34:59
+Ingo Wolf (Spherity GmbH, DE): the common criteria approach.
+
+11:34:59 --> 11:35:02
+Ingo Wolf (Spherity GmbH, DE): Might help us if we don't go…
+
+11:35:02 --> 11:35:14
+Ingo Wolf (Spherity GmbH, DE): too deeply in the details, I would say, so if we concentrate on the VC part, rather than understanding every implementation detail of the use cases we look at.
+
+11:35:14 --> 11:35:15
+Ingo Wolf (Spherity GmbH, DE): Um.
+
+11:35:15 --> 11:35:21
+Ingo Wolf (Spherity GmbH, DE): Otherwise, um, yeah, I'm… I was expecting that we…
+
+11:35:21 --> 11:35:26
+Ingo Wolf (Spherity GmbH, DE): pick and choose from existing W3C specifications.
+
+11:35:26 --> 11:35:35
+Ingo Wolf (Spherity GmbH, DE): Uh, that are matured to recommendation status, or still at candidate recommendation, and, um…
+
+11:35:35 --> 11:35:38
+Ingo Wolf (Spherity GmbH, DE): Look what we can learn.
+
+11:35:38 --> 11:35:43
+Ingo Wolf (Spherity GmbH, DE): realize or address in terms of requirements.
+
+11:35:43 --> 11:35:47
+Ingo Wolf (Spherity GmbH, DE): With the existing technologies, so that would be…
+
+11:35:47 --> 11:35:56
+Ingo Wolf (Spherity GmbH, DE): our approach, and then look where are gaps where we need to fill or reference external specifications.
+
+11:35:55 --> 11:35:58
+Susanne Guth-Orlowski: Thank you, Ingo.
+
+11:35:58 --> 11:36:03
+Susanne Guth-Orlowski: Okay, so if I may, there's something going on in the chat again.
+
+11:35:59 --> 11:36:00
+Ingo Wolf (Spherity GmbH, DE): Of course, Cardinal.
+
+11:36:03 --> 11:36:05
+Susanne Guth-Orlowski: Um…
+
+11:36:08 --> 11:36:16
+Susanne Guth-Orlowski: Okay, so my fear is a little bit that if we do not.
+
+11:36:16 --> 11:36:30
+Susanne Guth-Orlowski: understand the eIDAS tool requirements and follow them, in the end, maybe we have something that is not accepted for the use cases that we want, that we want to accept the, you know.
+
+11:36:30 --> 11:36:41
+Susanne Guth-Orlowski: we want to have acceptance for. So, um, if we just, you know, say it's high security, and… but it's not high assurance.
+
+11:36:41 --> 11:36:54
+Susanne Guth-Orlowski: of eIDAS tool, then I think we run into a problem that someone says, yes, but it's… it's high security, but it's not meeting the requirements of eIDAS, so it's not a high assurance profile for me.
+
+11:36:54 --> 11:36:57
+Susanne Guth-Orlowski: Um, that, that would be…
+
+11:36:57 --> 11:37:01
+Susanne Guth-Orlowski: So, that would be then, uh…
+
+11:37:01 --> 11:37:03
+Susanne Guth-Orlowski: Yeah, I don't know, I mean…
+
+11:37:04 --> 11:37:09
+Susanne Guth-Orlowski: I'm always a fan of solving very concrete problems.
+
+11:37:09 --> 11:37:16
+Susanne Guth-Orlowski: And the concrete problem that we have is that we want to make W3C verifiable credentials.
+
+11:37:16 --> 11:37:22
+Susanne Guth-Orlowski: become usable for eIDAS use cases.
+
+11:37:22 --> 11:37:23
+Susanne Guth-Orlowski: Um…
+
+11:37:23 --> 11:37:32
+Susanne Guth-Orlowski: And I'm fearing that we're not reaching that goal when we just do high assurance requirements from somewhere else.
+
+11:37:32 --> 11:37:37
+Susanne Guth-Orlowski: Yeah, so there's comments on those. Ivan.
+
+11:37:41 --> 11:37:46
+Ivan Herman: So I'm a bit surprised in a way. I thought —.
+
+11:37:46 --> 11:37:50
+Ivan Herman: That there is a clear set of requirements.
+
+11:37:50 --> 11:37:55
+Ivan Herman: already specified by some European body.
+
+11:37:55 --> 11:38:01
+Ivan Herman: which says for a technology to be acceptable for them as high high assurance.
+
+11:38:01 --> 11:38:05
+Ivan Herman: These and these are the technical requirement that it has to fulfill.
+
+11:38:02 --> 11:38:04
+Susanne Guth-Orlowski: Mm-hmm.
+
+11:38:05 --> 11:38:12
+Ivan Herman: So, we are not in the situation of reinventing any wheel in this respect.
+
+11:38:12 --> 11:38:15
+Ivan Herman: So, what we have to understand.
+
+11:38:15 --> 11:38:26
+Ivan Herman: let's say, what if there are other credential frameworks that are accepted as high assurance? What do they have which we don't have in inverted comma.
+
+11:38:26 --> 11:38:30
+Ivan Herman: Or what we have to put into this profile. So…
+
+11:38:31 --> 11:38:35
+Ivan Herman: I understand that, in general, if we were starting from scratch.
+
+11:38:35 --> 11:38:45
+Ivan Herman: then we would have to go through the choice of use cases and extract requirements, et cetera, et cetera. But I…
+
+11:38:45 --> 11:38:59
+Ivan Herman: was expecting, or I thought that this has already been done somewhere. There is a crystallization of what the requirements are technically, and the only thing we have to answer is, do we.
+
+11:38:59 --> 11:39:06
+Ivan Herman: fulfill those requirements, or what do we have to do in VC to fulfill those requirements?
+
+11:39:06 --> 11:39:11
+Ivan Herman: Uh, so I'm a little bit worried that we would be…
+
+11:39:11 --> 11:39:25
+Ivan Herman: sort of diluted in the work of going through use cases, etc, and essentially repeat something that someone somewhere has already done, and had concluded that.
+
+11:39:25 --> 11:39:27
+Ivan Herman: These are the requirements.
+
+11:39:25 --> 11:39:38
+Susanne Guth-Orlowski: Yeah, I thought the same, but let's see what others said here. Next in line, yeah, Olivier, next in line is Tim Shuyuan.
+
+11:39:31 --> 11:39:32
+Olivier Gostan | PRISMALIS: But…
+
+11:39:32 --> 11:39:37
+Olivier Gostan | PRISMALIS: If I may, can you hear me?
+
+11:39:37 --> 11:39:39
+Olivier Gostan | PRISMALIS: Wait, because…
+
+11:39:39 --> 11:39:43
+Olivier Gostan | PRISMALIS: Oh, Sarah, go ahead. Go ahead. Sorry.
+
+11:39:39 --> 11:39:43
+Susanne Guth-Orlowski: You're coming next after that, okay, Olivier?
+
+11:39:43 --> 11:39:46
+Susanne Guth-Orlowski: Tim, it's your turn.
+
+11:39:48 --> 11:39:50
+Tim Schojohann (Cryptar / Plattform Industry 4.0 - Germany): Thanks a lot.
+
+11:39:50 --> 11:40:06
+Tim Schojohann (Cryptar / Plattform Industry 4.0 - Germany): So I think on the one hand, because we started also with, we have something in AIDAS, and this is a strong foundation where we have concrete use cases on. At the same time, I think the challenge is that.
+
+11:40:06 --> 11:40:15
+Tim Schojohann (Cryptar / Plattform Industry 4.0 - Germany): Similar to AIDAS, different frameworks are being created everywhere, right? And the world is not AIDAS.
+
+11:40:15 --> 11:40:27
+Tim Schojohann (Cryptar / Plattform Industry 4.0 - Germany): Um, so the… the… my perspective would be if we… if we look at interoperability to say how does it play with the… with the instruments, and how do we make sure we have at least.
+
+11:40:27 --> 11:40:32
+Tim Schojohann (Cryptar / Plattform Industry 4.0 - Germany): the same security level, not to slip into the assurance.
+
+11:40:32 --> 11:40:50
+Tim Schojohann (Cryptar / Plattform Industry 4.0 - Germany): naming, but of course, if we then look at other regions, we cannot have a lower security level than their basic requirements, so to say. So I think this is much more of a interoperability, harmonization kind of thing to make sure it.
+
+11:40:50 --> 11:40:54
+Tim Schojohann (Cryptar / Plattform Industry 4.0 - Germany): The different frameworks can can attach to it.
+
+11:40:54 --> 11:41:01
+Tim Schojohann (Cryptar / Plattform Industry 4.0 - Germany): Once it's ready, because I don't think we will get the same rule set all over the world at the end of the day.
+
+11:41:01 --> 11:41:04
+Tim Schojohann (Cryptar / Plattform Industry 4.0 - Germany): So that would be my two cents.
+
+11:41:02 --> 11:41:06
+Susanne Guth-Orlowski: Thank you, Tim. And now, Olivier, it's you.
+
+11:41:08 --> 11:41:15
+Olivier Gostan | PRISMALIS: Yeah, I just want to make sure that we're in line with what Ivan said earlier, because they're all defined.
+
+11:41:15 --> 11:41:25
+Olivier Gostan | PRISMALIS: So right now, while we're doing this, because the OpenID HAIP does not meet the height standard, so they're defined in two places, right? They're defined legally.
+
+11:41:25 --> 11:41:37
+Olivier Gostan | PRISMALIS: And they're defined technically. So legally, it's in the… I don't remember the article number, but on the regulation, it says there are three levels that specify low, substantial, and high.
+
+11:41:37 --> 11:41:53
+Olivier Gostan | PRISMALIS: And then in the implementing regulation, you have all the technical specification and minimum procedure for each level in the annex, the criteria and everything. So I thought that's what we were basing ourselves on. I have the regulation number. I can put it in the notes. And so the whole point was to make the.
+
+11:41:53 --> 11:42:06
+Olivier Gostan | PRISMALIS: W3C HAP compatible with the high assurance at the level of the EIDAS requirements.
+
+11:41:58 --> 11:42:00
+Ivan Herman: Exactly.
+
+11:42:06 --> 11:42:07
+Olivier Gostan | PRISMALIS: Because…
+
+11:42:07 --> 11:42:17
+Olivier Gostan | PRISMALIS: you know, it is defined, and there are some… so to what Ivan said earlier, there are some existing, published, implementing regulations. Now we can use that as a basis.
+
+11:42:16 --> 11:42:30
+Susanne Guth-Orlowski: Yeah, no, I do agree, because otherwise, as Ivan said, you know, what are our requirements, you know, what are we trying to achieve? But next is deadlift again.
+
+11:42:17 --> 11:42:20
+Ivan Herman: We should do that, sorry.
+
+11:42:30 --> 11:42:32
+Susanne Guth-Orlowski: Please, thank all of you.
+
+11:42:33 --> 11:42:35
+Detlef Hühnlein: Yes.
+
+11:42:35 --> 11:42:46
+Detlef Hühnlein: to clarify the correspondence between level of assurance. The level of assurance in the eIDAS regulation is.
+
+11:42:46 --> 11:42:51
+Detlef Hühnlein: defined. It's only defined for identity.
+
+11:42:51 --> 11:43:04
+Detlef Hühnlein: It's in Article 8 of the eIDAS regulation, and it's, um, the details are… have been spelled out what this means for identity in, um, implementing acts.
+
+11:43:05 --> 11:43:07
+Detlef Hühnlein: 2015.
+
+11:43:07 --> 11:43:13
+Detlef Hühnlein: slash 1502. So, there is… it is defined what this means for…
+
+11:43:13 --> 11:43:17
+Detlef Hühnlein: Um, for an identity, um, mechanism?
+
+11:43:17 --> 11:43:21
+Detlef Hühnlein: To be… to reach level of assurance high.
+
+11:43:21 --> 11:43:23
+Detlef Hühnlein: And so when we are…
+
+11:43:25 --> 11:43:36
+Detlef Hühnlein: And this, again, points to this common criteria ISO standard. In an indirect way, it mentions.
+
+11:43:36 --> 11:43:38
+Detlef Hühnlein: Um…
+
+11:43:39 --> 11:43:51
+Detlef Hühnlein: to be resistant against attacker with high attack potential. This corresponds to this ISO standards.
+
+11:43:51 --> 11:43:53
+Detlef Hühnlein: high, and then…
+
+11:43:54 --> 11:43:55
+Detlef Hühnlein: 4…
+
+11:43:55 --> 11:44:01
+Detlef Hühnlein: To own the next level is substantial, which corresponds to.
+
+11:44:01 --> 11:44:04
+Detlef Hühnlein: the term moderate.
+
+11:44:04 --> 11:44:06
+Detlef Hühnlein: And other…
+
+11:44:06 --> 11:44:10
+Detlef Hühnlein: Levels are Enhanced, Basic, and Basic.
+
+11:44:10 --> 11:44:12
+Detlef Hühnlein: So it's…
+
+11:44:12 --> 11:44:17
+Detlef Hühnlein: This mapping is from the eIDAS perspective, it's pretty clear.
+
+11:44:18 --> 11:44:19
+Detlef Hühnlein: And…
+
+11:44:21 --> 11:44:27
+Detlef Hühnlein: So we… I think we can take the shortcut, and probably should take the shortcut, that.
+
+11:44:27 --> 11:44:32
+Detlef Hühnlein: Our work should be to take.
+
+11:44:32 --> 11:44:40
+Detlef Hühnlein: W3 VCDM 2.0 and create a set of additional profiling.
+
+11:44:40 --> 11:44:42
+Detlef Hühnlein: Requirements.
+
+11:44:43 --> 11:44:57
+Detlef Hühnlein: in order to… to have the possibility to reach this level of security high. Or, if you wish, um, it's similar… the level of assurance high for identity.
+
+11:44:54 --> 11:44:56
+Susanne Guth-Orlowski: Yeah.
+
+11:44:57 --> 11:45:05
+Detlef Hühnlein: And so one important point where I see a potential challenge is.
+
+11:45:05 --> 11:45:15
+Detlef Hühnlein: The flexibility of using linked data, this is something which is very hard to do.
+
+11:45:16 --> 11:45:18
+Detlef Hühnlein: use in this…
+
+11:45:18 --> 11:45:23
+Detlef Hühnlein: I need to have a high level of assurance or security.
+
+11:45:23 --> 11:45:28
+Detlef Hühnlein: So this is, at least this is one of the main challenge points.
+
+11:45:25 --> 11:45:26
+Susanne Guth-Orlowski: Uh-huh.
+
+11:45:30 --> 11:45:32
+Detlef Hühnlein: And we…
+
+11:45:32 --> 11:45:34
+Detlef Hühnlein: Yeah, it's…
+
+11:45:34 --> 11:45:40
+Detlef Hühnlein: The set of use cases is probably not… not that… should not be in the focus here, probably.
+
+11:45:38 --> 11:45:53
+Susanne Guth-Orlowski: Okay, so I understand you correctly, Detlef, that you're saying we can use eIDAS 2.0, a level of assurance high — this is also where the name of our profile comes from — and use those requirements.
+
+11:45:40 --> 11:45:41
+Detlef Hühnlein: That's my point.
+
+11:45:54 --> 11:46:01
+Susanne Guth-Orlowski: And then we have to look at basically the leaked data stuff and see how we resolve that.
+
+11:46:01 --> 11:46:05
+Susanne Guth-Orlowski: Okay, great. Now, next is Olivier.
+
+11:46:12 --> 11:46:14
+Susanne Guth-Orlowski: Ah, okay.
+
+11:46:13 --> 11:46:15
+Olivier Gostan | PRISMALIS: Sorry, I just didn't lower from earlier.
+
+11:46:13 --> 11:46:14
+Nick Smith: Let's see.
+
+11:46:14 --> 11:46:17
+Susanne Guth-Orlowski: A legacy hand, not to say old hand, right?
+
+11:46:17 --> 11:46:20
+Susanne Guth-Orlowski: Okay, thank you.
+
+11:46:20 --> 11:46:23
+Olivier Gostan | PRISMALIS: No, but it's okay.
+
+11:46:22 --> 11:46:23
+Nick Smith: Mm-hmm.
+
+11:46:24 --> 11:46:39
+Nick Smith: I've never heard that before, Susanne. I'm going to use that. Yeah, that was a really good discussion. And that was actually very helpful thinking about what high assurance is. I think we could start by focusing the specification towards AIDIS.
+
+11:46:39 --> 11:46:56
+Nick Smith: But also, well, and also keep one eye open to what we come up with, how it would compare to other standards and whether it would meet some of those other requirements. So I don't think we have to be so binary or disciplined to say it's only for ADIS.
+
+11:46:44 --> 11:46:45
+Susanne Guth-Orlowski: No.
+
+11:46:56 --> 11:47:07
+Nick Smith: Maybe we can help describe, you know, what the needs are for IDIS and then how that would look for other similar standards globally.
+
+11:47:07 --> 11:47:16
+Nick Smith: And, yeah, it kind of comes back to me of, like, we do need to talk about what high assurance really means in whatever we come up with.
+
+11:47:12 --> 11:47:22
+Susanne Guth-Orlowski: Yeah, I mean, uh, in case you're not so familiar, high assurance is defined in the EIDAS, and this is also where the name of our group comes from. Uh, and I guess…
+
+11:47:22 --> 11:47:23
+Susanne Guth-Orlowski: Yeah, thank you.
+
+11:47:23 --> 11:47:25
+Nick Smith: No, I, I…
+
+11:47:25 --> 11:47:37
+Nick Smith: I get that, I get that. What I'm really saying is, if we're writing a W3C spec that could be used outside of that, then we need to extend that meaning to what does that mean outside of AEDIS.
+
+11:47:33 --> 11:47:51
+Susanne Guth-Orlowski: Yes, yes. And I think that can be a next step. So for me, I think it's important that we have something that meets specific requirements, and then we can see, okay, what can we do elsewhere in the world, maybe to other regulations? Do we have gaps there? Do we need a second?
+
+11:47:39 --> 11:47:41
+Nick Smith: Yes.
+
+11:47:47 --> 11:47:49
+Nick Smith: Yes.
+
+11:47:51 --> 11:47:56
+Susanne Guth-Orlowski: profile or the like for different regulations and jurisdictions.
+
+11:47:51 --> 11:47:52
+Nick Smith: Yes.
+
+11:47:56 --> 11:47:58
+Susanne Guth-Orlowski: Um.
+
+11:47:57 --> 11:48:03
+Nick Smith: We could even have a couple of us looking at that in parallel as the specs coming up.
+
+11:48:01 --> 11:48:07
+Susanne Guth-Orlowski: Something like that would also have been my idea. Ivan, you raised your hand.
+
+11:48:09 --> 11:48:16
+Ivan Herman: Okay, so to become more specific and to ease our own work, first of all.
+
+11:48:16 --> 11:48:17
+Ivan Herman: Uh…
+
+11:48:17 --> 11:48:23
+Ivan Herman: practicality is that we should not concentrate on BCDN 2.0, but 2.1.
+
+11:48:23 --> 11:48:30
+Ivan Herman: Because there are lots of things that have been done in the past year in this area.
+
+11:48:26 --> 11:48:27
+Susanne Guth-Orlowski: Mm-hmm.
+
+11:48:30 --> 11:48:36
+Ivan Herman: And one of the very important thing is that all the major building blocks of the family.
+
+11:48:36 --> 11:48:45
+Ivan Herman: Have now a very detailed and very elaborate document added, which is a threat model for each of them.
+
+11:48:45 --> 11:48:55
+Ivan Herman: So, there is a threat model for VCDM, there is a threat model for the DI, so the data integrity spec, etc.
+
+11:48:55 --> 11:48:58
+Ivan Herman: I would hope…
+
+11:48:58 --> 11:49:06
+Ivan Herman: that many questions raised by EIDS or any other body.
+
+11:49:06 --> 11:49:20
+Ivan Herman: might have answers in the threat model. So we do not have to again reinvent the wheel, which was list. Maybe, Susanne, we should give a list of the specification and notes.
+
+11:49:20 --> 11:49:27
+Ivan Herman: that are under making, which would be useful for this work, and which is done by the VC working group.
+
+11:49:27 --> 11:49:37
+Ivan Herman: Again, we should not start only from the VCDM 2.0, but to the whole family, including these threat models.
+
+11:49:29 --> 11:49:31
+Susanne Guth-Orlowski: Mm-hmm.
+
+11:49:34 --> 11:49:49
+Susanne Guth-Orlowski: Okay, yeah, thank you very much. And threat models was also on my list of what we needed for all of the means that we are suggesting in the profile. So thank you for that. That's really helpful. Good to know that's already there.
+
+11:49:50 --> 11:50:11
+Susanne Guth-Orlowski: All right, I think, if I'm not mistaken, let me summarize, make sure we're all on the same page, but then we have achieved something important today. We do concentrate on the requirements of eIDAS 2.0 High Insurance Profile.
+
+11:50:11 --> 11:50:26
+Susanne Guth-Orlowski: as the requirements. And we work out a profile that works for that with the help of one, two, maximum three use cases.
+
+11:50:26 --> 11:50:41
+Susanne Guth-Orlowski: Um, and then after that, you know, we can see if there are other gaps to… we can compare it, yeah, to other solutions and so forth. And one of the main challenges will be, uh, the linked data.
+
+11:50:41 --> 11:50:44
+Susanne Guth-Orlowski: Um, and how we can handle that.
+
+11:50:44 --> 11:50:49
+Susanne Guth-Orlowski: Do we agree that this is the focus?
+
+11:50:49 --> 11:50:56
+Susanne Guth-Orlowski: Um, of what we're trying to do, because that, that's really important that we're all on the same page here, because if not.
+
+11:50:56 --> 11:50:59
+Susanne Guth-Orlowski: We're all looking after different requirements.
+
+11:51:00 --> 11:51:03
+Susanne Guth-Orlowski: Alright, I don't see any protests.
+
+11:51:03 --> 11:51:24
+Susanne Guth-Orlowski: So, what I ask you to do now that we have 11:51 is, with all your expertise, please go through this first part of the draft specification and review the text. As a reminder, this is AI-generated from me.
+
+11:51:24 --> 11:51:34
+Susanne Guth-Orlowski: Uh, so it can be full of errors. Um, it just should show the general way of how to proceed. Uh, make your edits and contributions.
+
+11:51:34 --> 11:51:56
+Susanne Guth-Orlowski: The ones who created this use case here, was it Malte? I don't know, that suggested this. Can you maybe come up with a little flow, how this use case is actually working? I can do the same for the registration about the DBP registry.
+
+11:51:56 --> 11:52:09
+Susanne Guth-Orlowski: Um, and I think we should stop at the use cases requirements. Yeah. So, uh, look at everything until, uh, as chapter four, make your contributions by change requests.
+
+11:52:09 --> 11:52:19
+Susanne Guth-Orlowski: Um, and then we can take all these change requests, uh, in the next meeting next year. So next week is canceled, the week after is canceled.
+
+11:52:19 --> 11:52:31
+Susanne Guth-Orlowski: Next week is Christmas, the week after is New Year's, and we'll see each other again, I think it's January 7th, maybe 6th, I'm not entirely sure.
+
+11:52:31 --> 11:52:39
+Susanne Guth-Orlowski: Um, and then we can talk about all the beautiful contributions that you've made to make this draft move forward.
+
+11:52:40 --> 11:52:50
+Susanne Guth-Orlowski: Is that a good plan for everyone? Or did you want to have anything else on the agenda, for example, for the next meeting?
+
+11:52:51 --> 11:52:55
+Susanne Guth-Orlowski: Other than, you know, discussing our progress and the contributions.
+
+11:52:57 --> 11:52:58
+Susanne Guth-Orlowski: Okay.
+
+11:52:58 --> 11:52:59
+Susanne Guth-Orlowski: Yeah, please.
+
+11:52:59 --> 11:53:11
+Carolynn: Susanne? Sorry, I couldn't find where to raise my hand. So, anyways, it doesn't matter. Olivier said that there was a list somewhere of…
+
+11:53:02 --> 11:53:03
+Susanne Guth-Orlowski: Oh.
+
+11:53:11 --> 11:53:15
+Carolynn: Of requirements for the from.
+
+11:53:13 --> 11:53:14
+Susanne Guth-Orlowski: Yes.
+
+11:53:17 --> 11:53:23
+Carolynn: from the, at least from the eIDAS high assurance profile.
+
+11:53:19 --> 11:53:22
+Susanne Guth-Orlowski: Yeah, yeah, mm-hmm.
+
+11:53:23 --> 11:53:28
+Carolynn: Do we want to like technical requirements?
+
+11:53:28 --> 11:53:30
+Carolynn: Do we wanna…
+
+11:53:30 --> 11:53:36
+Carolynn: Point to them, or add them directly in the documents so that they're available, or…
+
+11:53:33 --> 11:53:42
+Susanne Guth-Orlowski: Yes, absolutely. So, Olivier, if you could provide the regulation number you said.
+
+11:53:44 --> 11:53:53
+Olivier Gostan | PRISMALIS: Yeah, I have all of them. I would extend beyond the identity because there's something else also on the service provider and everything. They're in a few places.
+
+11:53:50 --> 11:54:06
+Susanne Guth-Orlowski: Yeah, if you please, Olivier, be so kind and make contributions to the document. Find out the number, make a change to point to those regulations and all the requirements, and then you can introduce them again.
+
+11:53:53 --> 11:53:55
+Carolynn: Oh.
+
+11:54:06 --> 11:54:15
+Susanne Guth-Orlowski: next time. Be prepared to speak about the contributions you made, okay?
+
+11:54:15 --> 11:54:19
+Susanne Guth-Orlowski: Okay, we have a deadlift with a comment.
+
+11:54:19 --> 11:54:20
+Olivier Gostan | PRISMALIS: Sure.
+
+11:54:22 --> 11:54:25
+Detlef Hühnlein: Yes, I put this…
+
+11:54:26 --> 11:54:36
+Detlef Hühnlein: Yeah, the route from Article 8 to C of the eIDAS regulation via this implementing act.
+
+11:54:36 --> 11:54:41
+Detlef Hühnlein: EU 2015, 1502, the annex.
+
+11:54:37 --> 11:54:38
+Susanne Guth-Orlowski: Mm-hmm.
+
+11:54:41 --> 11:54:45
+Detlef Hühnlein: And in this annex, there is a clause 231.
+
+11:54:45 --> 11:54:49
+Detlef Hühnlein: which speaks about authentication. And…
+
+11:54:49 --> 11:54:57
+Detlef Hühnlein: There is, for authentication, there's a definition what level of assurance high means.
+
+11:54:54 --> 11:54:55
+Susanne Guth-Orlowski: Yeah?
+
+11:54:57 --> 11:55:02
+Detlef Hühnlein: And it… in the end, it's, uh, literally…
+
+11:55:02 --> 11:55:06
+Detlef Hühnlein: The authentication mechanism shall be, um…
+
+11:55:06 --> 11:55:16
+Detlef Hühnlein: shall be robust against an attacker with high attack potential. And this is what I meant… what I mentioned of…
+
+11:55:17 --> 11:55:25
+Detlef Hühnlein: at the beginning, this high attack potential is, um, to be understood according to this ISO standard.
+
+11:55:25 --> 11:55:27
+Detlef Hühnlein: So, in the end.
+
+11:55:27 --> 11:55:28
+Detlef Hühnlein: This is…
+
+11:55:28 --> 11:55:37
+Detlef Hühnlein: one of the crucial requirements. And whatever we are defining, we at least need to…
+
+11:55:37 --> 11:55:40
+Detlef Hühnlein: Take care that this is fulfilled.
+
+11:55:40 --> 11:55:48
+Detlef Hühnlein: Everything else is… is probably more… a little more fuzzy, yeah? What the… if you read through…
+
+11:55:48 --> 11:55:54
+Detlef Hühnlein: the INOS regulation, the implementing acts, and the ETSI standards, for example.
+
+11:55:55 --> 11:56:01
+Detlef Hühnlein: There's more, in many places, more freedom, but this is very concrete.
+
+11:56:01 --> 11:56:05
+Detlef Hühnlein: So we probably may want to…
+
+11:56:05 --> 11:56:11
+Detlef Hühnlein: to look at this high attack potential robustness.
+
+11:56:11 --> 11:56:12
+Detlef Hühnlein: Um…
+
+11:56:13 --> 11:56:18
+Detlef Hühnlein: early. That's my point. Should I…
+
+11:56:18 --> 11:56:27
+Detlef Hühnlein: Should I raise a pull request, or could I serve as co-editor, or how should we proceed?
+
+11:56:23 --> 11:56:38
+Susanne Guth-Orlowski: Um, uh, yeah, maybe we already have four editors, so maybe, uh, why don't you create a pull request for now, um, with that, uh, is that, by the way, Olivier, is that the same that you're pointing at?
+
+11:56:31 --> 11:56:33
+Detlef Hühnlein: Yes.
+
+11:56:35 --> 11:56:36
+Detlef Hühnlein: Okay.
+
+11:56:37 --> 11:56:39
+Detlef Hühnlein: Or, or just…
+
+11:56:43 --> 11:56:58
+Olivier Gostan | PRISMALIS: Yes, there's there's another one, and there's an implementing act, and for qualified attestation in the next 5 on the trust service rules. I think they apply as well. I think there's a there's different for different things. There's different areas.
+
+11:56:58 --> 11:57:02
+Olivier Gostan | PRISMALIS: the EAA protocol and OpenID for VP and ISO is, I think.
+
+11:57:02 --> 11:57:19
+Olivier Gostan | PRISMALIS: 1813, I think. I mean, I have it somewhere. So I think if we can keep, I think it's a good idea to keep an idea of the, you know, relevant existing tests and so that we can have a one place because yes, there are many and they're all different.
+
+11:57:03 --> 11:57:05
+Susanne Guth-Orlowski: Yeah, yeah.
+
+11:57:05 --> 11:57:07
+Susanne Guth-Orlowski: So, okay, you do…
+
+11:57:13 --> 11:57:15
+Susanne Guth-Orlowski: Yep.
+
+11:57:19 --> 11:57:28
+Olivier Gostan | PRISMALIS: One thing I wanted to approach also is that based on the threat models that were added in 2.1.
+
+11:57:28 --> 11:57:45
+Olivier Gostan | PRISMALIS: I think we should really look into that, because I think the whole point is to provide, because it leaves the mitigation to the policies. And so it is where you say, okay, but then we have the high assurance profile, and with that we have a testable pinned model.
+
+11:57:28 --> 11:57:29
+Susanne Guth-Orlowski: Mm-hmm.
+
+11:57:39 --> 11:57:41
+Susanne Guth-Orlowski: Yeah.
+
+11:57:45 --> 11:57:58
+Olivier Gostan | PRISMALIS: That's, to me, the combination of a threat model that is applied, uh, and the proper HAP mitigations are, you know, matching that, that provides the high assurance, uh, and it goes beyond the EIDAS.
+
+11:57:54 --> 11:58:03
+Susanne Guth-Orlowski: Absolutely, and absolutely agreed, Olivier, and thank you for supporting that as well. And I have another hand from Ivan before we close.
+
+11:57:58 --> 11:57:59
+Carolynn: Okay.
+
+11:58:05 --> 11:58:13
+Ivan Herman: Yeah, if it's helpful, then by the time of next year's meeting.
+
+11:58:13 --> 11:58:18
+Ivan Herman: I can put together a table which lists all the documents that are in the making.
+
+11:58:18 --> 11:58:23
+Ivan Herman: in the 2.1 family, which are at least relevant.
+
+11:58:23 --> 11:58:28
+Ivan Herman: And with each of them which have it the reference to the note of.
+
+11:58:28 --> 11:58:31
+Ivan Herman: Uh, threat model, when they exist already.
+
+11:58:29 --> 11:58:31
+Susanne Guth-Orlowski: Uh, amazing.
+
+11:58:31 --> 11:58:32
+Susanne Guth-Orlowski: Ivan, yeah.
+
+11:58:31 --> 11:58:33
+Ivan Herman: So I would…
+
+11:58:33 --> 11:58:45
+Ivan Herman: I will put up a table… I will put up a table, for the time being, just another MD file in the repository. We can let… see later how we use it.
+
+11:58:42 --> 11:58:43
+Susanne Guth-Orlowski: Yes.
+
+11:58:44 --> 11:58:48
+Susanne Guth-Orlowski: Amazing. That would be very helpful. Thank you for that, Eva.
+
+11:58:45 --> 11:58:47
+Ivan Herman: But it's no problem for me to do that.
+
+11:58:49 --> 11:58:57
+Susanne Guth-Orlowski: Okay, great. So we are at the hour more or less. I wish you, it was a wonderful, very important discussion. Thank you for that.
+
+11:58:49 --> 11:58:52
+Ivan Herman: Yeah, I'm happy to do that.
+
+11:58:57 --> 11:59:00
+Susanne Guth-Orlowski: Oh, how did…
+
+11:58:58 --> 11:59:04
+Carolynn: Sorry, Susanne, can I just, sorry, I managed to raise my hand.
+
+11:59:00 --> 11:59:02
+Susanne Guth-Orlowski: Yeah.
+
+11:59:04 --> 11:59:15
+Carolynn: So for the moment, when we look at the specification, we immediately launch into the European regulatory framework.
+
+11:59:15 --> 11:59:22
+Carolynn: But I think we should start by defining what we're talking about. What is high assurance? What does that mean?
+
+11:59:19 --> 11:59:30
+Susanne Guth-Orlowski: High assurance is defined by eIDAS, and we discussed today that we first want to follow that route and then see if it meets.
+
+11:59:22 --> 11:59:23
+Carolynn: And where do…
+
+11:59:30 --> 11:59:31
+Carolynn: Yes.
+
+11:59:31 --> 11:59:36
+Carolynn: This I understand, but it's not defined in the document, in the specification document.
+
+11:59:32 --> 11:59:33
+Susanne Guth-Orlowski: No, no.
+
+11:59:33 --> 11:59:49
+Susanne Guth-Orlowski: Correct. And that's that's what we are trying. That was the discussion afterwards where we said, okay, we have to link to where this is defined. And there Detlef and Olivier were coming up with, you know, numbers and links to that document so that we have high assurance.
+
+11:59:36 --> 11:59:37
+Carolynn: So…
+
+11:59:44 --> 11:59:45
+Carolynn: Mm-hmm.
+
+11:59:49 --> 11:59:54
+Susanne Guth-Orlowski: defined and I fully agree we need to point to that from the document.
+
+11:59:57 --> 12:00:09
+Carolynn: Exactly, and now in Chapter 2, you have a list of terminology terms with acronyms, actually, which is more like a glossary, uh, but high assurance is not part of that…
+
+12:00:08 --> 12:00:21
+Susanne Guth-Orlowski: Okay, Caroline, uh, I'm writing this down, yeah, that we need to define high assurance, um, and I think we, we agreed to do that anyway, um.
+
+12:00:09 --> 12:00:11
+Carolynn: list.
+
+12:00:21 --> 12:00:33
+Susanne Guth-Orlowski: Uh, but, you know, I write it down as something that we definitely want to make clear in the future. Uh, and I let everyone go now, Olivier. Is that fine with you? Because you raised your hand, and…
+
+12:00:35 --> 12:00:50
+Olivier Gostan | PRISMALIS: I just had something for Ivan before, but because he mentioned he will do a table with everything and I was wondering if he can find the time, I hate to put work on others, but to identify the threats that are relevant to the high assurance profile from the 2.1.
+
+12:00:50 --> 12:01:05
+Olivier Gostan | PRISMALIS: Because I know the content tampering, the anti-proofing maybe, but I think his perspective is much deeper than mine on identifying which of the threats that are identified in 2.1 are the most relevant to the high assurance profile.
+
+12:01:03 --> 12:01:10
+Susanne Guth-Orlowski: Yeah, and I think, I mean, we have time, Olivier. I fully agree this needs to be done, but we cannot do it today.
+
+12:01:05 --> 12:01:08
+Olivier Gostan | PRISMALIS: I.
+
+12:01:11 --> 12:01:20
+Olivier Gostan | PRISMALIS: But we have free weeks here, right? I mean, I know the holidays, but that's my point. If it was just for next week, I would say no, but…
+
+12:01:11 --> 12:01:13
+Susanne Guth-Orlowski: Yeah, that's true.
+
+12:01:17 --> 12:01:34
+Susanne Guth-Orlowski: Okay, so Ivan will do what he can. I again would like to thank you for today. Thank you very much for your contribution and for your engagement. It's lovely. I see you on the 7th. I wish you great season holidays.
+
+12:01:20 --> 12:01:22
+Olivier Gostan | PRISMALIS: Okay.
+
+12:01:24 --> 12:01:27
+Olivier Gostan | PRISMALIS: No, I can reach out, yeah.
+
+12:01:34 --> 12:01:41
+Susanne Guth-Orlowski: and a wonderful New Year's party, and we will see each other again in January.
+
+12:01:41 --> 12:01:43
+Susanne Guth-Orlowski: Thank you where.
+
+12:01:44 --> 12:01:46
+Nick Smith: Thanks, Susanne.
+
+12:01:46 --> 12:01:48
+Nick Smith: Merry Christmas.
+
+12:01:47 --> 12:01:48
+Tim Schojohann (Cryptar / Plattform Industry 4.0 - Germany): Thanks a lot.
+
+12:01:47 --> 12:01:49
+Susanne Guth-Orlowski: What it is.
+
+12:01:50 --> 12:01:53
+Georg: Happy holidays. Thank you, Susanne.
+
+12:01:52 --> 12:01:54
+Detlef Hühnlein: Thank you. Bye.
+
+12:02:06 --> 12:02:08
+Susanne Guth-Orlowski: Danke schön. Ingo.
+
+12:02:08 --> 12:02:10
+Susanne Guth-Orlowski: Ähm.
+
+12:02:12 --> 12:02:18
+Susanne Guth-Orlowski: Wenn da jetzt die Minutes rauskommen, wie purzeln die da raus. Schickst du mir, was.
+
+12:02:20 --> 12:02:33
+Ingo Wolf (Spherity GmbH, DE): Um, ja, ich schick dir, das Transcript, als machogen MDA-Feile oder, och wie lesberen Text-to-Elder-Form, den Video-Michnit konnt ich dir auch uber G-Drive verfu.
+
+12:02:30 --> 12:02:35
+Susanne Guth-Orlowski: Ich weiß gar nicht, ob wir den da irgendwo hochladen können. Können wir das Meeting hochladen.
+
+12:02:37 --> 12:02:41
+Susanne Guth-Orlowski: Also, ich glaube, das Audio reicht wahrscheinlich oder.
+
+12:02:45 --> 12:02:48
+Ingo Wolf (Spherity GmbH, DE): Ja, das mich dich dann erste Raus.
+
+12:02:47 --> 12:02:54
+Susanne Guth-Orlowski: Aber das ist Total Easy bei Zoo: Du kriegst ja 2 Files. Du kriegst Video mit Audio und nur Audio.
+
+12:02:48 --> 12:02:51
+Ingo Wolf (Spherity GmbH, DE): Ripple our mushroom soups.
+
+12:02:53 --> 12:02:54
+Ingo Wolf (Spherity GmbH, DE): Ah, okay.
+
+12:02:55 --> 12:02:57
+Susanne Guth-Orlowski: Ja.
+
+12:02:56 --> 12:02:57
+Ingo Wolf (Spherity GmbH, DE): Mm-hmm.
+
+12:02:57 --> 12:03:03
+Susanne Guth-Orlowski: Ja, wir sortieren uns da schon, und beim vierten Mal geht es Total Easy.
+
+12:02:58 --> 12:03:01
+Ingo Wolf (Spherity GmbH, DE): Don't charge me. Ich schick dir zu, zu baldigt es hier.
+
+12:03:01 --> 12:03:03
+Ingo Wolf (Spherity GmbH, DE): Perfect, Bob.
+
+12:03:03 --> 12:03:08
+Susanne Guth-Orlowski: Danke Nochmal. Jo Tschüss.
+
+12:03:06 --> 12:03:08
+Ingo Wolf (Spherity GmbH, DE): And it's done.
+
+12:03:08 --> 12:03:10
+Ingo Wolf (Spherity GmbH, DE): Yeah, man, this time.
