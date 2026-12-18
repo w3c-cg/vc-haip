@@ -114,12 +114,126 @@ This matrix is preliminary, not an exhaustive legal conformity assessment.
 
 ## 4. Use cases
 
-### 4.1 UC-01: Higher education credentials for the labour market (Pub-EAA)
+### 4.1 UC-01: Higher education credentials for the labour market
 
-**Scenario:** A graduate receives an electronic higher education credential based on European Digital Credentials for Learning (EDC) and VCDM. The graduate presents their qualification to an employer or another authorised relying party.
+**Scenario:** A graduate receives an electronic higher education credential based on European Digital Credentials for Learning (EDC), the European Learning Model (ELM) and VCDM. The graduate holds it in a wallet and presents the qualification, in whole or in part, to an employer or another authorised relying party, usually in another Member State and often many years after the award.
 
-**Actors:** Education institution or authorised public issuer, authentic source, graduate, wallet, employer or qualification recognition service.
+**Actors:** Awarding body (education institution); issuer, which is the awarding body itself or a provider acting on its behalf; authentic source; accrediting body; graduate (holder and subject); wallet; relying party (employer, recruitment system, recognition authority, another education institution).
 
+#### 4.1.1 Why this use case
+
+- The credential is personal and long-lived. A qualification stays relevant for decades, longer than keys, algorithms and sometimes the awarding body itself.
+- Its value depends on facts outside the credential: the accreditation of the awarding body at the time of the award, and the meaning of the vocabularies that describe level, field and learning outcomes.
+- The decisions it supports (hiring, admission, access to a regulated profession) are hard to undo.
+- Existing practice is already based on W3C Verifiable Credentials: EDC uses JSON-LD and ELM, and according to Europass is sealed with JAdES. The profile should let this practice reach high assurance without flattening its semantics (see #10).
+
+#### 4.1.2 Regulatory starting point
+
+The Commission proposal COM(2026) 992 final ("Skills Portability Act", not yet adopted) sets the frame for qualifications in national qualifications frameworks:
+
+- Digital qualification attestations are issued to EUDI Wallets as QEAAs or as Pub-EAAs (Article 3(1)).
+- They comply with the W3C Verifiable Credential Data Model and use ELM as the common semantic model (Annex I).
+- Member States communicate lists of awarding bodies, accreditations and qualifications, which the Commission makes public (Article 3(4)).
+- Relying parties can verify that the attestation was issued by a designated issuer, that the qualification "was awarded by an awarding body accredited at the time of the award", that the attestation has not been tampered with, and that it "has not been suspended or revoked" (Article 7(1)).
+
+**Regulatory dependency.** Today an attestation in this use case cannot be issued to an EUDI Wallet as a W3C Verifiable Credential alone, on any track:
+
+- Electronic attestations of attributes issued to wallet units comply with at least one of the standards in Annex II to Implementing Regulation (EU) 2024/2979 (Article 4(1) of Implementing Regulation (EU) 2024/2977, as amended).
+- The same applies to QEAAs and Pub-EAAs (Annex II to Implementing Regulation (EU) 2025/1569, as amended).
+- That Annex II, as replaced by Implementing Regulation (EU) 2026/1731, contains clauses 2 to 6 of ETSI TS 119 472-1 V1.2.1, which cover SD-JWT VC and ISO/IEC mdoc. Clause 7 (JSON-LD W3C VC) is not included.
+- Recital 1 of Implementing Regulation (EU) 2026/1731 states that wallets should also support the W3C VCDM format "when the new profiles on the W3C VCDM format are available".
+
+UC-01 therefore depends on W3C VC being brought into that Annex. A testable high-assurance profile is one of the inputs that make this possible. Open point: recital 10 of Implementing Regulation (EU) 2024/2979 says wallets may support other formats for specific use cases; how this relates to Article 4(1) above is to be confirmed.
+
+#### 4.1.3 Tracks
+
+| Track | When it applies | Signature or seal |
+| --- | --- | --- |
+| Pub-EAA (main track) | Public awarding bodies, or a public sector body designated to issue on their behalf | Qualified, with a certificate that identifies the issuer as responsible for the authentic source or designated to act on its behalf (Article 45f(1)(b) eIDAS) |
+| QEAA | A qualified trust service provider issues, verifying attributes against the authentic source | Qualified |
+| Non-qualified EAA | What falls outside the proposal: private providers, credentials outside national frameworks, issuers outside the EU | Advanced or other |
+
+The profile should state which requirements are common to the three tracks and which differ.
+
+#### 4.1.4 Issuance variants
+
+**Variant A: the awarding body issues and seals.** The institution is both the authentic source and the issuer. It needs its own qualified seal and, on the Pub-EAA track, the corresponding certificate and notification.
+
+**Variant B: central issuance on behalf.** The institution remains responsible for its records. A central provider issues and seals on its behalf, so that institutions do not each have to procure and manage qualified seals. [Malte: German model, roles of the central services, legal basis for designation.]
+
+In variant B the qualified seal is the provider's. The authority of the awarding body rests on data carried in the credential, so the profile must make that data verifiable:
+
+- the identity of the awarding body on whose behalf the credential is issued;
+- the mandate that entitles the provider to issue for that body;
+- the accreditation of the awarding body for the qualification, as of the time of the award.
+
+Points to settle for variant B:
+
+1. Whether the central provider is a public sector body designated by the Member State (Article 3(46) eIDAS), which keeps the variant on the Pub-EAA track, or a qualified trust service provider (QEAA track).
+2. How the issuer certificate identifies the authentic source. ETSI TS 119 412-6 V1.1.1 (clause 8.3, Annex A) carries it in the QcPSB statement, which appears to hold a single authentic source. If each institution is an authentic source, this implies one certificate per institution or an authentic source defined at an aggregate level.
+
+#### 4.1.5 Mapping to the ETSI draft
+
+Draft ETSI EN 319 472-1 V1.2.5 (public review, comments until 4 January 2027) defines the JSON-LD W3C VC realisation in clause 7. It is the closest existing specification and the profile should reuse its terms and identifiers where it restates them (see #11).
+
+| Need in UC-01 | Draft EN 319 472-1 V1.2.5 | Gap for the profile |
+| --- | --- | --- |
+| Signal that the credential is a Pub-EAA or QEAA | 7.2.2 | None identified |
+| Issuer identity, Member State, registration identifier | 7.2.4 | None identified |
+| Issuance on behalf of the awarding body | 7.2.5 (`onBehalf`) | Verification rules |
+| Mandate and accreditation | 7.2.10 (evidence types `mandate` and `accreditation`) | Accreditation evidence has no structure; link to the public lists of awarding bodies and accreditations |
+| One subject per credential | 7.2.6 | EDC credentials that reference several entities |
+| Contexts, vocabularies and schemas | 7.2.1 | No integrity protection or version pinning for `@context` and `credentialSchema` |
+| Status | 7.2.11 | Suspension excluded for QEAA and Pub-EAA (see 4.1.6) |
+| Holder binding | 7.5 (key, claim, biometric, none) | Presentation of claim-bound credentials |
+| Qualified seal, enveloping proof | 7.6.3, 7.6.4 (JAdES) | None identified |
+| Qualified seal, embedded proof | 7.6.5 | No cryptosuite; no rule for carrying the certificate reference |
+| Presentation | Draft EN 319 472-2 V1.3.4, Annexes A and C | JOSE only; none for Data Integrity |
+
+#### 4.1.6 Status: revocation and suspension
+
+The proposal requires both. Where a qualification is withdrawn or suspended, the issuer "shall revoke or suspend" the attestation (Article 6(2)), and a suspended attestation is not evidence of the qualification "for the duration of the suspension" (Article 6(5)).
+
+The current implementing rules allow only revocation for QEAAs and Pub-EAAs: the status "shall not support any other status values, such as suspension" (Annex II to Implementing Regulation (EU) 2024/2979, adaptation of EAA-4.2.11.1-06). The ETSI draft records the consequence in NOTE 2 to clause 7.2.11.1.
+
+Proposal for the profile: the core supports suspension as a state distinct from revocation and reversible; the EU module restricts it for QEAAs and Pub-EAAs for as long as the EU rules do. This is a regulatory gap to report, not one the profile can close.
+
+#### 4.1.7 Securing mechanism
+
+UC-01 does not select one. Both are recorded:
+
+- **Enveloping proofs (JOSE with JAdES).** Matches current EDC practice. In the ETSI draft this path is specified up to the qualified seal.
+- **Embedded proofs (Data Integrity).** Keeps the linked-data model end to end and supports selective disclosure suites. Not yet specified for qualified seals.
+
+[Malte: state of the discussion among German institutions and federal states.]
+
+#### 4.1.8 Requirements derived from UC-01
+
+Identifiers refer to the table in 4.3. Items marked "new" are proposed additions.
+
+| ID | Requirement for UC-01 |
+| --- | --- |
+| REQ-01 | ELM semantics are preserved; the credential is not reduced to a flat set of claims |
+| REQ-02 | The awarding body is identified as the authentic source, also when it is not the issuer |
+| REQ-03 | Issuer authority is verifiable on each track, including mandate in variant B |
+| REQ-04 | Qualified seal validation, for enveloping and for embedded proofs |
+| REQ-05 | Holder binding suited to a personal credential [first iteration or later: to be decided] |
+| REQ-07 | Validity and status, with revocation and suspension as distinct states |
+| REQ-08 | Selective presentation, for instance the qualification without the full transcript |
+| REQ-10 | Protocol binding and replay protection |
+| new | Accreditation and mandate are verifiable as of the time of the award and of issuance, not only at verification time |
+| new | Contexts, vocabularies and schemas are integrity-protected and versioned, so that meaning does not change after issuance |
+| new | The credential remains verifiable over decades, including after the awarding body has merged or closed and after algorithms are deprecated |
+| new | A record of what the verifier checked can be kept |
+
+#### 4.1.9 Open issues for UC-01
+
+1. Pub-EAA or QEAA for variant B (4.1.4, point 1).
+2. Identification of the authentic source in the issuer certificate when one provider serves many institutions (4.1.4, point 2).
+3. Migration from EDC on VCDM 1.1 to VCDM 2.0 without loss of ELM semantics.
+4. Suspension for QEAAs and Pub-EAAs (4.1.6).
+5. Holder binding from the first iteration.
+6. Relation between Article 4(1) of Implementing Regulation (EU) 2024/2977 and recital 10 of Implementing Regulation (EU) 2024/2979 (4.1.2).
 
 ### 4.2 UC-02: Company authentication for DPP and EPREL (QEAA / EUCC)
 
