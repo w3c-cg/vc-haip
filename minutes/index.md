@@ -6,13 +6,14 @@ This public archive documents the Community Group's meetings, discussions, decis
 
 ## 2026
 
-| No | Date | Meeting | Minutes |
-| --- | --- | --- | --- |
-| #1 | 10 December 2026 | Kick-off meeting | [Meeting minutes](2026-12-10-kickoff.md) |
+| No | Date | Meeting | Minutes.md | Transkript | Audio |
+| --- | --- | --- | --- | --- | --- |
+| #1 | 10 December 2026 | Kick-off meeting | [Meeting minutes](2026-12-10-kickoff.md) | - | - |
+| #2 | 17 December 2026 | CG Meeting | [Meeting minutes](2026-12-17-CGM.md) | [Raw text](2026.12.17%20W3C%20VC%20HAP%20CG%20Meeting%20Transcript.txt) | [Audio](2026.12.17Audio.m4a) |
 
 ## Recurring meetings
 
-The Community Group meets weekly on Thursdays at 11:00 CET, with a break over the Christmas holiday period.
+The Community Group meets weekly on Thursdays at 11:00 CET, with a break over the Christmas holiday period. Please find the group calendar and dial-in information [here](https://www.w3.org/groups/cg/vc-haip/calendar/).
 
 ## Corrections and contributions
 
